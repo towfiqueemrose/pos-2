@@ -1,0 +1,4 @@
+[     314ms] TypeError: Cannot read properties of undefined (reading 'plugins')
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:39747
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:198
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:209

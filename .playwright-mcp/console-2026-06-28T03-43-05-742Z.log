@@ -1,0 +1,100 @@
+[      94ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[      97ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[      98ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[     176ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782618185828:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)
+[  239468ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[  239471ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[  239472ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[  239542ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782618425201:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)
+[  241796ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[  241798ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[  241800ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[  241814ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782618427530:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)
+[  247422ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[  247425ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[  247426ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[  247456ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782618433158:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)
+[  255537ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[  255547ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[  255549ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/index.php/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[  255560ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782618441276:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)

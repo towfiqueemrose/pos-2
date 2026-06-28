@@ -1,0 +1,431 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "TIC Limited" [ref=e4] [cursor=pointer]:
+      - /url: http://localhost:8000/dashboard
+      - generic [ref=e5]: TIC Limited
+    - navigation [ref=e6]:
+      - button " Toggle navigation" [ref=e7] [cursor=pointer]:
+        - text: 
+        - generic [ref=e8]: Toggle navigation
+      - generic [ref=e9]:
+        - link "" [ref=e10] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e11]: 
+        - text:       
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - link " English" [ref=e15] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=e16]: 
+            - text: English
+        - listitem [ref=e17]:
+          - link " POS" [ref=e18] [cursor=pointer]:
+            - /url: http://localhost:8000/pos
+            - generic [ref=e19]: 
+            - text: POS
+        - listitem [ref=e20]:
+          - link "User Image admin" [ref=e21] [cursor=pointer]:
+            - /url: "#"
+            - img "User Image" [ref=e22]
+            - text: admin
+  - complementary [ref=e23]:
+    - list [ref=e25]:
+      - listitem [ref=e26]:
+        - link " Dashboard" [ref=e27] [cursor=pointer]:
+          - /url: http://localhost:8000/dashboard
+          - generic [ref=e28]: 
+          - text: Dashboard
+      - listitem [ref=e29]:
+        - link " Users " [ref=e30] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e31]: 
+          - text: Users
+          - generic [ref=e33]: 
+        - text:  
+      - listitem [ref=e34]:
+        - link " Sales " [ref=e35] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e36]: 
+          - text: Sales
+          - generic [ref=e38]: 
+        - text:     
+      - listitem [ref=e39]:
+        - link " Contacts " [ref=e40] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e41]: 
+          - text: Contacts
+          - generic [ref=e43]: 
+        - text:      
+      - listitem [ref=e44]:
+        - link " Advance " [ref=e45] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e46]: 
+          - text: Advance
+          - generic [ref=e48]: 
+        - text:  
+      - listitem [ref=e49]:
+        - link " Coupons new " [ref=e50] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e51]: 
+          - generic [ref=e52]:
+            - text: Coupons
+            - generic [ref=e53]: new
+          - generic [ref=e55]: 
+        - text:    
+      - listitem [ref=e56]:
+        - link " Quotation " [ref=e57] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e58]: 
+          - text: Quotation
+          - generic [ref=e60]: 
+        - text:  
+      - listitem [ref=e61]:
+        - link " Purchase " [ref=e62] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e63]: 
+          - text: Purchase
+          - generic [ref=e65]: 
+        - text:   
+      - listitem [ref=e66]:
+        - link " Accounts " [ref=e67] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e68]: 
+          - text: Accounts
+          - generic [ref=e70]: 
+        - text:     
+      - listitem [ref=e71]:
+        - link " Items " [ref=e72] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e73]: 
+          - text: Items
+          - generic [ref=e75]: 
+        - text:         
+      - listitem [ref=e76]:
+        - link " Stock " [ref=e77] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e78]: 
+          - text: Stock
+          - generic [ref=e80]: 
+        - text:  
+      - listitem [ref=e81]:
+        - link " Expenses " [ref=e82] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e83]: 
+          - text: Expenses
+          - generic [ref=e85]: 
+        - text:  
+      - listitem [ref=e86]:
+        - link " Places " [ref=e87] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e88]: 
+          - text: Places
+          - generic [ref=e90]: 
+        - text:  
+      - listitem [ref=e91]:
+        - link " Messaging " [ref=e92] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e93]: 
+          - text: Messaging
+          - generic [ref=e95]: 
+        - text:  
+      - listitem [ref=e96]:
+        - link " Reports " [ref=e97] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e98]: 
+          - text: Reports
+          - generic [ref=e100]: 
+        - text:                        
+      - listitem [ref=e101]:
+        - link " Warehouse " [ref=e102] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e103]: 
+          - text: Warehouse
+          - generic [ref=e105]: 
+        - text:  
+      - listitem [ref=e106]:
+        - link " Settings " [ref=e107] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e108]: 
+          - text: Settings
+          - generic [ref=e110]: 
+        - text:          
+      - listitem [ref=e111]:
+        - link " Video Tutorial" [ref=e112] [cursor=pointer]:
+          - /url: https://www.youtube.com/playlist?list=PLFHe6h2YfEen9xYtwkCLLoxgi9l6OGhva
+          - generic [ref=e113]: 
+          - text: Video Tutorial
+  - generic [ref=e114]:
+    - heading "Dashboard" [level=1] [ref=e116]
+    - generic [ref=e120]:
+      - generic [ref=e124]:
+        - generic [ref=e126]:
+          - button "Today" [ref=e127] [cursor=pointer]
+          - button "Weekly" [ref=e128] [cursor=pointer]
+          - button "Monthly" [ref=e129] [cursor=pointer]
+          - button "Yearly" [ref=e130] [cursor=pointer]
+          - button "All" [ref=e131] [cursor=pointer]
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - heading "TK0" [level=3] [ref=e135]
+            - paragraph [ref=e136]: Purchase Due
+          - generic [ref=e138]: 
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "TK0" [level=3] [ref=e142]
+            - paragraph [ref=e143]: Sales Due
+          - generic [ref=e145]: 
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - heading "TK0" [level=3] [ref=e149]
+            - paragraph [ref=e150]: Sales
+          - generic [ref=e152]: 
+        - generic [ref=e154]:
+          - generic [ref=e155]:
+            - heading "TK0" [level=3] [ref=e156]
+            - paragraph [ref=e157]: Expense
+          - generic [ref=e159]: 
+      - generic [ref=e160]:
+        - generic [ref=e162]:
+          - generic [ref=e164]: 
+          - generic [ref=e165]:
+            - generic [ref=e166]: "20"
+            - generic [ref=e167]: Customers
+        - generic [ref=e169]:
+          - generic [ref=e171]: 
+          - generic [ref=e172]:
+            - generic [ref=e173]: "7"
+            - generic [ref=e174]: Suppliers
+        - generic [ref=e176]:
+          - generic [ref=e178]: 
+          - generic [ref=e179]:
+            - generic [ref=e180]: "0"
+            - generic [ref=e181]: Purchases
+        - generic [ref=e183]:
+          - generic [ref=e185]: 
+          - generic [ref=e186]:
+            - generic [ref=e187]: "0"
+            - generic [ref=e188]: Invoices
+      - generic [ref=e189]:
+        - heading "Purchase, Sales & Expense Bar Chart" [level=3] [ref=e193]
+        - generic [ref=e198]:
+          - heading "Recently Added Items" [level=3] [ref=e200]
+          - table [ref=e202]:
+            - rowgroup [ref=e203]:
+              - row "Sl.No Item Name Item Sales Price" [ref=e204]:
+                - cell "Sl.No" [ref=e205]
+                - cell "Item Name" [ref=e206]
+                - cell "Item Sales Price" [ref=e207]
+            - rowgroup [ref=e208]:
+              - row "1 Ball Pen TK 100.00" [ref=e209]:
+                - cell "1" [ref=e210]
+                - cell "Ball Pen" [ref=e211]
+                - cell "TK 100.00" [ref=e212]
+              - row "2 cctv TK 2,200.00" [ref=e213]:
+                - cell "2" [ref=e214]
+                - cell "cctv" [ref=e215]
+                - cell "TK 2,200.00" [ref=e216]
+              - row "3 Kiau TK 201,010.70" [ref=e217]:
+                - cell "3" [ref=e218]
+                - cell "Kiau" [ref=e219]
+                - cell "TK 201,010.70" [ref=e220]
+              - row "4 As123 TK 1,000.00" [ref=e221]:
+                - cell "4" [ref=e222]
+                - cell "As123" [ref=e223]
+                - cell "TK 1,000.00" [ref=e224]
+              - row "5 kk TK 1,200.00" [ref=e225]:
+                - cell "5" [ref=e226]
+                - cell "kk" [ref=e227]
+                - cell "TK 1,200.00" [ref=e228]
+              - row "6 tplink c54 TK 0.00" [ref=e229]:
+                - cell "6" [ref=e230]
+                - cell "tplink c54" [ref=e231]
+                - cell "TK 0.00" [ref=e232]
+              - row "7 tplink TK 2,250.00" [ref=e233]:
+                - cell "7" [ref=e234]
+                - cell "tplink" [ref=e235]
+                - cell "TK 2,250.00" [ref=e236]
+              - row "8 Kalolite Capsulle TK 30.00" [ref=e237]:
+                - cell "8" [ref=e238]
+                - cell "Kalolite Capsulle" [ref=e239]
+                - cell "TK 30.00" [ref=e240]
+              - row "9 Mashroom TK 12.00" [ref=e241]:
+                - cell "9" [ref=e242]
+                - cell "Mashroom" [ref=e243]
+                - cell "TK 12.00" [ref=e244]
+              - row "10 Tshirt TK 500.00" [ref=e245]:
+                - cell "10" [ref=e246]
+                - cell "Tshirt" [ref=e247]
+                - cell "TK 500.00" [ref=e248]
+      - generic [ref=e251]:
+        - heading "Stock Alert" [level=3] [ref=e253]
+        - generic [ref=e255]:
+          - generic [ref=e257]:
+            - generic [ref=e260]:
+              - text: Show
+              - combobox "Show entries" [ref=e261]:
+                - option "10" [selected]
+                - option "25"
+                - option "50"
+                - option "100"
+              - text: entries
+            - generic [ref=e264]:
+              - text: "Search:"
+              - searchbox "Search:" [ref=e265]
+            - generic [ref=e267]:
+              - button "Copy" [ref=e268] [cursor=pointer]
+              - button "Excel" [ref=e269] [cursor=pointer]
+              - button "PDF" [ref=e270] [cursor=pointer]
+              - button "Print" [ref=e271] [cursor=pointer]
+              - button "CSV" [ref=e272] [cursor=pointer]
+              - button "Columns" [ref=e273] [cursor=pointer]
+          - grid [ref=e274]:
+            - rowgroup [ref=e275]:
+              - 'row "#: activate to sort column ascending Item Name: activate to sort column ascending Category Name: activate to sort column ascending Brand Name: activate to sort column ascending Stock: activate to sort column ascending" [ref=e276]':
+                - 'columnheader "#: activate to sort column ascending" [ref=e277] [cursor=pointer]': "# "
+                - 'columnheader "Item Name: activate to sort column ascending" [ref=e278] [cursor=pointer]': Item Name 
+                - 'columnheader "Category Name: activate to sort column ascending" [ref=e279] [cursor=pointer]': Category Name 
+                - 'columnheader "Brand Name: activate to sort column ascending" [ref=e280] [cursor=pointer]': Brand Name 
+                - 'columnheader "Stock: activate to sort column ascending" [ref=e281] [cursor=pointer]': Stock 
+            - rowgroup [ref=e282]:
+              - row "IT020019 Ball Pen Grocery Old Neavy 0.00" [ref=e283]:
+                - gridcell "IT020019" [ref=e284]
+                - gridcell "Ball Pen" [ref=e285]
+                - gridcell "Grocery" [ref=e286]
+                - gridcell "Old Neavy" [ref=e287]
+                - gridcell "0.00" [ref=e288]
+              - row "IT020017 Kiau Electronics Vivo" [ref=e289]:
+                - gridcell "IT020017" [ref=e290]
+                - gridcell "Kiau" [ref=e291]
+                - gridcell "Electronics" [ref=e292]
+                - gridcell "Vivo" [ref=e293]
+                - gridcell [ref=e294]
+              - row "IT020015 kk Electronics" [ref=e295]:
+                - gridcell "IT020015" [ref=e296]
+                - gridcell "kk" [ref=e297]
+                - gridcell "Electronics" [ref=e298]
+                - gridcell [ref=e299]
+                - gridcell [ref=e300]
+              - row "IT020013 tplink Electronics" [ref=e301]:
+                - gridcell "IT020013" [ref=e302]
+                - gridcell "tplink" [ref=e303]
+                - gridcell "Electronics" [ref=e304]
+                - gridcell [ref=e305]
+                - gridcell [ref=e306]
+              - row "IT020011 Mashroom Grocery Vivo 0.00" [ref=e307]:
+                - gridcell "IT020011" [ref=e308]
+                - gridcell "Mashroom" [ref=e309]
+                - gridcell "Grocery" [ref=e310]
+                - gridcell "Vivo" [ref=e311]
+                - gridcell "0.00" [ref=e312]
+          - status [ref=e313]: Showing 1 to 5 of 5 entries (filtered from 19 total entries)
+          - list [ref=e315]:
+            - listitem:
+              - link "Previous" [ref=e316]:
+                - /url: "#"
+            - listitem:
+              - link "1" [ref=e317]:
+                - /url: "#"
+            - listitem:
+              - link "Next" [ref=e318]:
+                - /url: "#"
+      - generic [ref=e319]:
+        - heading "Top 10 Trending Items" [level=3] [ref=e323]
+        - generic [ref=e327]:
+          - heading "Recent Sales Invoices" [level=3] [ref=e329]
+          - table [ref=e331]:
+            - rowgroup [ref=e332]:
+              - row "Sl.No Date Invoice ID Customer Total Status Created by" [ref=e333]:
+                - cell "Sl.No" [ref=e334]
+                - cell "Date" [ref=e335]
+                - cell "Invoice ID" [ref=e336]
+                - cell "Customer" [ref=e337]
+                - cell "Total" [ref=e338]
+                - cell "Status" [ref=e339]
+                - cell "Created by" [ref=e340]
+            - rowgroup [ref=e341]:
+              - row "1 22-09-2024 SL42 Walk-in customer TK 43,590.00 Paid Admin" [ref=e342]:
+                - cell "1" [ref=e343]
+                - cell "22-09-2024" [ref=e344]
+                - cell "SL42" [ref=e345]
+                - cell "Walk-in customer" [ref=e346]
+                - cell "TK 43,590.00" [ref=e347]
+                - cell "Paid" [ref=e348]
+                - cell "Admin" [ref=e349]
+              - row "2 22-09-2024 SL41 Md Abdul Rashid TK 520.00 Unpaid Admin" [ref=e350]:
+                - cell "2" [ref=e351]
+                - cell "22-09-2024" [ref=e352]
+                - cell "SL41" [ref=e353]
+                - cell "Md Abdul Rashid" [ref=e354]
+                - cell "TK 520.00" [ref=e355]
+                - cell "Unpaid" [ref=e356]
+                - cell "Admin" [ref=e357]
+              - row "3 19-09-2024 SL40 Walk-in customer TK 22,520.00 Paid Admin" [ref=e358]:
+                - cell "3" [ref=e359]
+                - cell "19-09-2024" [ref=e360]
+                - cell "SL40" [ref=e361]
+                - cell "Walk-in customer" [ref=e362]
+                - cell "TK 22,520.00" [ref=e363]
+                - cell "Paid" [ref=e364]
+                - cell "Admin" [ref=e365]
+              - row "4 16-09-2024 SL39 Walk-in customer TK 3,170.00 Paid Admin" [ref=e366]:
+                - cell "4" [ref=e367]
+                - cell "16-09-2024" [ref=e368]
+                - cell "SL39" [ref=e369]
+                - cell "Walk-in customer" [ref=e370]
+                - cell "TK 3,170.00" [ref=e371]
+                - cell "Paid" [ref=e372]
+                - cell "Admin" [ref=e373]
+              - row "5 13-09-2024 SL38 Walk-in customer TK 22,520.00 Paid Admin" [ref=e374]:
+                - cell "5" [ref=e375]
+                - cell "13-09-2024" [ref=e376]
+                - cell "SL38" [ref=e377]
+                - cell "Walk-in customer" [ref=e378]
+                - cell "TK 22,520.00" [ref=e379]
+                - cell "Paid" [ref=e380]
+                - cell "Admin" [ref=e381]
+              - row "6 12-09-2024 SL37 Walk-in customer TK 565.00 Unpaid Admin" [ref=e382]:
+                - cell "6" [ref=e383]
+                - cell "12-09-2024" [ref=e384]
+                - cell "SL37" [ref=e385]
+                - cell "Walk-in customer" [ref=e386]
+                - cell "TK 565.00" [ref=e387]
+                - cell "Unpaid" [ref=e388]
+                - cell "Admin" [ref=e389]
+              - row "7 12-09-2024 SL36 Walk-in customer TK 22,000.00 Paid Admin" [ref=e390]:
+                - cell "7" [ref=e391]
+                - cell "12-09-2024" [ref=e392]
+                - cell "SL36" [ref=e393]
+                - cell "Walk-in customer" [ref=e394]
+                - cell "TK 22,000.00" [ref=e395]
+                - cell "Paid" [ref=e396]
+                - cell "Admin" [ref=e397]
+              - row "8 07-09-2024 SL35 Walk-in customer TK 1,215.00 Unpaid Admin" [ref=e398]:
+                - cell "8" [ref=e399]
+                - cell "07-09-2024" [ref=e400]
+                - cell "SL35" [ref=e401]
+                - cell "Walk-in customer" [ref=e402]
+                - cell "TK 1,215.00" [ref=e403]
+                - cell "Unpaid" [ref=e404]
+                - cell "Admin" [ref=e405]
+              - row "9 31-08-2024 SL34 Mazharul Islam TK 1,000.00 Paid Admin" [ref=e406]:
+                - cell "9" [ref=e407]
+                - cell "31-08-2024" [ref=e408]
+                - cell "SL34" [ref=e409]
+                - cell "Mazharul Islam" [ref=e410]
+                - cell "TK 1,000.00" [ref=e411]
+                - cell "Paid" [ref=e412]
+                - cell "Admin" [ref=e413]
+              - row "10 31-08-2024 SL33 Walk-in customer TK 1,000.00 Paid Admin" [ref=e414]:
+                - cell "10" [ref=e415]
+                - cell "31-08-2024" [ref=e416]
+                - cell "SL33" [ref=e417]
+                - cell "Walk-in customer" [ref=e418]
+                - cell "TK 1,000.00" [ref=e419]
+                - cell "Paid" [ref=e420]
+                - cell "Admin" [ref=e421]
+  - contentinfo [ref=e422]:
+    - generic [ref=e425]:
+      - text: সকল কারিগরী সহযোগিতায়ঃ
+      - link "TIC Limited" [ref=e426] [cursor=pointer]:
+        - /url: https://tic.com.bd
+    - strong [ref=e427]: সফটওয়্যার ভার্শনঃ ৮.৬

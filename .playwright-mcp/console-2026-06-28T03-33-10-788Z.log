@@ -1,0 +1,24 @@
+[     516ms] TypeError: Cannot read properties of undefined (reading 'getContext')
+    at http://localhost:8000/theme/assets/js/app.js:193:20
+    at http://localhost:8000/theme/assets/js/app.js:405:3
+[     518ms] [WARNING] jQuery.Deferred exception: $(...).iCheck is not a function TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340) undefined @ http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1
+[     523ms] TypeError: $(...).iCheck is not a function
+    at HTMLDocument.<anonymous> (http://localhost:8000/login:85:16)
+    at e (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30038)
+    at t (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:2:30340)
+[     567ms] Uncaught TypeError: Cannot read properties of null (reading 'getElementsByClassName')
+    at window.particlesJS (https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js?_=1782617591285:8:22397)
+    at <anonymous> (http://localhost:8000/theme/assets/js/app.js:49:4)
+    at c (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:28326)
+    at fireWith (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:29071)
+    at l (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:79900)
+    at i (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:83435)
+    at dispatch (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:43063)
+    at v.handle (http://localhost:8000/theme/assets/js/jquery-3.6.0.min.js:1:41047)
+[   11503ms] TypeError: Cannot read properties of undefined (reading 'plugins')
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:39747
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:198
+    at http://localhost:8000/theme/plugins/chartjs/chartjs-plugin-colorschemes.min.js:7:209

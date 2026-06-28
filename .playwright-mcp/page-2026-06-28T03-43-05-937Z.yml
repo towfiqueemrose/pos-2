@@ -1,0 +1,35 @@
+- generic [ref=e6]:
+  - link "logo" [ref=e7] [cursor=pointer]:
+    - /url: /
+    - img "logo" [ref=e8]
+  - heading "শপকিপার সফটওয়ারে লগইন করুন" [level=3] [ref=e9]
+  - generic [ref=e10]:
+    - textbox "Email/Username" [ref=e12]:
+      - /placeholder: এখানে ইমেইল অথবা ইউজারনেম লিখুন
+    - textbox "Password" [ref=e14]:
+      - /placeholder: এখানে পাসওয়ার্ড লিখুন
+    - generic [ref=e15]:
+      - button "লগইন করুন" [ref=e16] [cursor=pointer]
+      - link "পাস-ওয়ার্ড ভুলে গেছি" [ref=e17] [cursor=pointer]:
+        - /url: http://localhost:8000/login/forgot_password
+    - generic [ref=e19]: আমাদেরকে অনুসরণ করুন
+    - list [ref=e21]:
+      - listitem [ref=e22]:
+        - link " ফেইসবুক" [ref=e23] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e24]: 
+          - text: ফেইসবুক
+      - listitem [ref=e25]:
+        - link " ইউটিউব" [ref=e26] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=e27]: 
+          - text: ইউটিউব
+      - listitem [ref=e28]:
+        - link " ওয়েব সাইট" [ref=e29] [cursor=pointer]:
+          - /url: https://tic.com.bd
+          - generic [ref=e30]: 
+          - text: ওয়েব সাইট
+  - paragraph [ref=e31]:
+    - text: সফটওয়্যারের সকল কারিগরী সহযোগিতায়
+    - link "TIC Limited" [ref=e32] [cursor=pointer]:
+      - /url: https://tic.com.bd
